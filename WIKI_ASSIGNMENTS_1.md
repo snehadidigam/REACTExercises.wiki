@@ -1,0 +1,8 @@
+**ASE ASSIGNMENT ONE**
+
+NAME: SNEHA DIDIGAM
+CLASS ID: 19
+STUDENT ID: 16230082
+
+This wiki page is the documentation for ASE ASSIGNMENT 1
+
